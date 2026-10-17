@@ -1,0 +1,53 @@
+# Birch-bark canoe
+
+![The birch-bark canoe afloat](images/birch-bark-canoe/afloat-bow.webp)
+
+Sheets of birch bark sewn over a frame of close-set ribs, with gunwales lashed on at intervals, three thwarts and high, upswept ends. Two people paddle it, one in the bow and one in the stern.
+
+## In Rough Seas
+
+For long river journeys. The canoe is fast and draws almost no water, and it is the one vessel that runs rapids without taking a rock strike every second. It is also fragile: a landing that a dugout would never notice can hole it. Carry spare birch bark and patch it on the way, and pick it up to carry it past whatever the river won't let you through.
+
+## Where it comes from
+
+The birch-bark canoe belongs to the peoples of the northern woodlands of North America, the Anishinaabe, Mi'kmaq, Cree and their neighbours, who built it from what the forest gave: birch bark for the skin, cedar for the ribs and sheathing, spruce root for the lashings and spruce gum for the seams. It was light enough to carry between lakes, and later French and British fur traders crossed half a continent in larger copies of it. The model follows a two-person river canoe of that tradition, with its ribs, wrapped gunwales and curled stems.
+
+## By the numbers
+
+| | |
+| --- | --- |
+| Speed | 2.1 × the raft, the fastest paddled boat |
+| Turning | nimble |
+| [Hull](Hull-Condition) | 2400 J |
+| [Wear](Hull-Condition#wear) | none |
+| [Mending](Mending) | 2 birch bark restore a third |
+| [Bilge](Bailing) | 600 litres |
+| [Capsized by](Surf-and-Swamping#capsizing) | a 0.75 m breaker |
+| [Rapids](Rapids) | runs them unharmed, the only vessel that does |
+| [Lightning](Lightning) | a strike nearby almost always breaks it |
+| [Left alone](Currents#drift) | drifts with the current and the wind |
+| [Mooring](Mooring) | tied to a post |
+| Carried | picked up |
+| Built from | 12 birch bark, 2 sticks and resin |
+| Wreckage | bark and a stick |
+
+## Its neighbours
+
+- The [dugout](Dugout) is the other river boat: slower and stuck where it was launched, but it shrugs off the knocks that hole a canoe.
+- The [coracle](Coracle) is the other boat you carry, worn on your back.
+- At sea it is out of its depth: the [hide currach](Currach) is the first boat for the coast.
+
+## Every form it takes
+
+| | |
+| --- | --- |
+| ![Afloat, from the side](images/birch-bark-canoe/afloat-side.webp) | ![Afloat, from the stern quarter](images/birch-bark-canoe/afloat-stern.webp) |
+| Afloat, from the side | From the stern quarter |
+| ![Afloat, from above](images/birch-bark-canoe/afloat-above.webp) | ![Beside the vanilla sailboat](images/birch-bark-canoe/beside-sailboat.webp) |
+| From above | Beside the sailboat |
+| ![Ashore, from the side](images/birch-bark-canoe/ashore-side.webp) | ![Ashore, from the quarter](images/birch-bark-canoe/ashore-quarter.webp) |
+| Ashore | Ashore, from the quarter |
+| ![Dropped on the ground](images/birch-bark-canoe/dropped.webp) | ![Carried](images/birch-bark-canoe/held.webp) |
+| Dropped on the ground | Carried |
+| ![The hotbar icon](images/birch-bark-canoe/icon.png) | ![The wreckage it leaves](images/birch-bark-canoe/wreckage.webp) |
+| In the hotbar | Its wreckage |
