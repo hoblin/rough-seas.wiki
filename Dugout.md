@@ -1,5 +1,3 @@
-# Dugout
-
 ![The dugout afloat](images/dugout/afloat-bow.webp)
 
 A single log, hollowed out with an axe. The bark stays on outside, the ends are left solid and blunt, and two ridges of uncut wood cross the floor to stiffen the hull. It is made from whatever wood was felled, and it looks like it: an oak dugout is oak, a pine one is pine.

@@ -1,5 +1,3 @@
-# Reed boat
-
 ![The reed boat afloat](images/reed-boat/afloat-bow.webp)
 
 Three bundles of reeds, lashed tight with reed rope and drawn up into a point at either end. It is built in minutes with a knife from a few armfuls of cattail or papyrus tops, and it takes one rower and a passenger.

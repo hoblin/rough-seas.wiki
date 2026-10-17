@@ -1,5 +1,3 @@
-# Wind and waves
-
 The sea has weather of its own. Wind has a direction and a strength, it changes over hours, and the waves follow it. Every vessel feels the waves; trees, clouds, rain and the roll of a boat all follow the wind, so a look around tells you what the sea is doing.
 
 ## Wind
@@ -48,10 +46,12 @@ Three things shape the sea beyond the table:
 
 The height in the table is the *significant height*: what an observer reports, the average of the highest third of the waves. Real waves scatter around it, and Rough Seas draws each one from the same distribution oceanographers use, the [Rayleigh distribution](https://en.wikipedia.org/wiki/Significant_wave_height). Most waves are lower than the significant height. About one in a hundred is half again as high, and one in three thousand twice as high. That one is what [capsizes](Surf-and-Swamping#capsizing) a boat that rode out a hundred smaller ones.
 
+![How many waves reach each height: most are lower than the sea's height, one in a hundred half again as high, one in three thousand twice as high](images/diagrams/wave-heights.svg)
+
 A wave comes every few seconds: 3.5 × √(height) seconds apart, so about 5 s in a 2 m sea and 8 s in a 5.5 m gale.
 
 ## What a wave does
 
-Each [vessel](Vessels) meets them in its own way: a low [dugout](Dugout) ships water in a 2 m sea that a [currach](Currach) rides over. What happens when a wave reaches a vessel is on its own page, [Surf and swamping](Surf-and-Swamping): the water it ships, the breaker that strikes the hull and the one that overturns it. Waves also strain a [mooring](Mooring) and drag an [anchor](Anchoring).
+Each [vessel](Vessels) meets them in its own way: a low [dugout](Dugout) ships water in a 2 m sea that a [currach](Hide-Currach) rides over. What happens when a wave reaches a vessel is on its own page, [Surf and swamping](Surf-and-Swamping): the water it ships, the breaker that strikes the hull and the one that overturns it. Waves also strain a [mooring](Mooring) and drag an [anchor](Anchoring).
 
 The surface of the sea is still drawn flat in 1.0: boats roll and pitch with the waves, more or less by their shape, but the swell itself is not yet visible. A visible sea is [in the works](Roadmap#in-the-works).

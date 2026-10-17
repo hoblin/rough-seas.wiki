@@ -1,5 +1,3 @@
-# World settings
-
 Rough Seas works in every world it is added to: the wind, [storms](Storms), [currents](Currents) and the [condition of every hull](Hull-Condition) come with the mod, whatever the world was made with. Two things on the new world screen decide how much sea there is and whether it can hurt you.
 
 ## The Rough Seas playstyle

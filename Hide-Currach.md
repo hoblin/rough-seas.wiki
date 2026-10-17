@@ -1,5 +1,3 @@
-# Hide currach
-
 ![The currach afloat](images/currach/afloat-bow.webp)
 
 A light wooden frame, laths bent over a flat floor and flaring out to the gunwale, with cured hides stretched over it and sealed with rendered fat. The bow rises to a point, the stern is cut square, and the oars ride on thole pins.
@@ -20,7 +18,7 @@ Currachs have worked the Atlantic coast of Ireland for as long as there are reco
 | Turning | steady |
 | [Hull](Hull-Condition) | 3000 J: it rides the sea, but one hard knock holes it |
 | [Wear](Hull-Condition#wear) | a tenth a day afloat |
-| [Mending](Mending) | 1 rendered fat restores a quarter |
+| [Mending](Mending) | 1 large prepared hide restores two thirds; rendered fat gives back wear, up to a quarter |
 | [Bilge](Bailing) | 1500 litres |
 | [Capsized by](Surf-and-Swamping#capsizing) | a 2 m breaker, the best of the small boats in surf |
 | [Rapids](Rapids) | takes them badly |

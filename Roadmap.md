@@ -1,5 +1,3 @@
-# Roadmap
-
 Where Rough Seas is heading. These are plans, not promises: the next release is planned in detail, the ones after it in outline, and the ideas further out are just that. Each release is named for what it adds to life at sea.
 
 ## 1.0 "Rough Seas"

@@ -1,5 +1,3 @@
-# Anchoring
-
 The [sailboat](Sailboat) carries a stone anchor in its prow. In vanilla it does nothing; in Rough Seas it holds the boat where you leave it, as well as the rope you let out allows.
 
 ## Letting go and hauling up
@@ -20,6 +18,8 @@ Anchor and warp together reach 210 metres.
 ## Scope
 
 How well an anchor holds depends on how much rope lies out against the depth, the *scope*. Sailors let out five to seven times the depth: the long rope lies along the seabed and pulls the anchor flat instead of lifting it out. Rough Seas lets out five times the depth, or all the rope aboard if that is less.
+
+![Rope out five times the depth lies along the bottom and holds the anchor flat; two times the depth lifts it off the bottom](images/diagrams/anchor-scope.svg)
 
 | Rope out, against the depth | Holds |
 | --- | --- |
